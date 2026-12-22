@@ -1,0 +1,15 @@
+Transaction_ID	Date	Product	Category	Region	Quantity	Unit_Price
+1003	2026/01/08	T-Shirt	Clothing	Gauteng	10	R180,00
+1006	2026/02/02	Jeans	Clothing	Western Cape	6	R450,00
+1009	2026/02/14	T-Shirt	Clothing	Gauteng	8	R180,00
+1013	2026/03/08	Jeans	Clothing	KZN	5	R450,00
+1001	2026/01/03	Laptop	Electronics	Gauteng	2	R12 500,00
+1002	2026/01/05	Mouse	Electronics	Western Cape	5	R250,00
+1005	2026/01/15	Keyboard	Electronics	Gauteng	4	R650,00
+1008	2026/02/09	Laptop	Electronics	KZN	1	R12 500,00
+1010	2026/02/18	Mouse	Electronics	KZN	7	R250,00
+1015	2026/03/15	Mouse	Electronics	Western Cape	4	R250,00
+1004	2026/01/12	Desk	Household	KZN	3	R2 200,00
+1007	2026/02/05	Chair	Household	Gauteng	2	R1 800,00
+1011	2026/03/01	Desk	Household	Western Cape	2	R2 200,00
+1014	2026/03/12	Chair	Household	Gauteng	3	R1 800,00

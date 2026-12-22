@@ -1,0 +1,9 @@
+This grapsh shows us that the best Revenue generating porduct that the company has is Laptops, with the smallest revenue generating product being Keyboards.
+
+We see based on the cluster chart that the best performing region is Gauteng and the worst is the Western Cape.  A clear distinction is shown where the best performing product(Laptop) was sold in the best performing region(Gauteng ), the worst performing region (Western Cape)wasn't selling the best performing product
+
+As seen with the pie chart, electronics generate the most reveneu for the company. Most of the electronics were purchased early in the year, in the months of Jan to early Feb, The rest of the year was shown having cutomers purchasing Housing and clothing, which generates less categories hence the decline. The reason for high electronic purchases in the begining of the year could be due to customers buying new deices for school and work. I would reommend companies have specials during these times to push electronic sales
+
+Electronics generate the most revenue for the company where as clothing generates the leaste. My recommendation is that the compay direct more of it's energy into it's Electronic department and focus less energy to its clothing department
+
+As disclosed by the table above, Laptops were shown generating more revenue for the company even though they have the least quantity shown. This can be tied to price of the product itself with laptops being the most expensive.  I recommend the company focus on providing products that are more expensive and are in demand than lower priced products such as clothes

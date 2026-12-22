@@ -1,0 +1,17 @@
+Transaction_ID,Date,Product,Category,Region,Quantity,Unit_Price
+1001,2026-01-03,Laptop,Electronics,Gauteng,2,12500
+1002,2026-01-05,Mouse,Electronics,Western Cape,5,250
+1003,2026-01-08,T-Shirt,Clothing,Gauteng,10,180
+1004,2026-01-12,Desk,Household,KZN,3,2200
+1005,2026-01-15,Keyboard,Electronics,Gauteng,4,650
+1006,2026-02-02,Jeans,Clothing,Western Cape,6,450
+1007,2026-02-05,Chair,Household,Gauteng,2,1800
+1008,2026-02-09,Laptop,Electronics,KZN,1,12500
+1009,2026-02-14,T-Shirt,Clothing,Gauteng,8,180
+1010,2026-02-18,Mouse,Electronics,KZN,7,250
+1011,2026-03-01,Desk,Household,Western Cape,2,2200
+1012,2026-03-04,Keyboard,Electronics,Gauteng,,650
+1013,2026-03-08,Jeans,Clothing,KZN,5,450
+1014,2026-03-12,Chair,Household,Gauteng,3,1800
+1014,2026-03-12,Chair,Household,Gauteng,3,1800
+1015,2026-03-15,Mouse,Electronics,Western Cape,4,
